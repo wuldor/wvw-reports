@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261129-193802-payn",
+      "title": "Kimjongboon",
+      "commanders": [
+        "Kimjongboon"
+      ],
+      "guild": {
+        "id": "BEBF5F9B-E62F-EE11-8465-0290273D6B3C",
+        "name": "Les Lions De Jade",
+        "tag": "Kaio"
+      },
+      "dateStart": "2026-11-29T19:38:02.000Z",
+      "dateEnd": "2026-11-29T20:25:28.154Z",
+      "dateLabel": "29/11/2026, 19:38:02 - 29/11/2026, 20:25:28",
+      "url": "https://wuldor.github.io/wvw-reports/?report=20261129-193802-payn",
+      "publishedBy": "wuldor",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 29,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 28,
+        "avgEnemySize": 35
+      }
+    },
+    {
       "id": "20261123-201056-rank",
       "title": "Yinhei",
       "commanders": [
