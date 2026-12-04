@@ -5,9 +5,39 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.0"
+    "version": "3.25.2"
   },
   "entries": [
+    {
+      "id": "20261204-180817-6w6a",
+      "title": "Angelicax, Zeranthea Forscythe",
+      "commanders": [
+        "Angelicax",
+        "Zeranthea Forscythe"
+      ],
+      "guild": {
+        "id": "EA29A951-A5F9-ED11-8465-0290273D6B3C",
+        "name": "Onyx Vanguard",
+        "tag": "ONYX"
+      },
+      "dateStart": "2026-12-04T18:08:17.000Z",
+      "dateEnd": "2026-12-04T19:57:30.024Z",
+      "dateLabel": "04/12/2026, 18:08:17 - 04/12/2026, 19:57:30",
+      "url": "https://wuldor.github.io/wvw-reports/?report=20261204-180817-6w6a",
+      "publishedBy": "wuldor",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 32,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 44,
+        "avgEnemySize": 58
+      }
+    },
     {
       "id": "20261129-193802-payn",
       "title": "Kimjongboon",
